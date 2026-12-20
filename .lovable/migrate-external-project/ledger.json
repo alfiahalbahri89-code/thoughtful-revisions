@@ -1,0 +1,88 @@
+{
+  "source": "uploaded-html",
+  "scope": "presentation revision, preserving local prototype behavior",
+  "capabilities": [
+    {
+      "capability": "login demo dengan NIS/NIP",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "jadwal siswa dan guru",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "tugas dan penilaian",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "absensi dan arsip CSV",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "materi file/link",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "forum dan chat simulasi",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "pengumuman",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "pengguna dan akademik",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "nilai dan rapor contoh",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "tutor berbasis aturan",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    },
+    {
+      "capability": "tema dan profil",
+      "source": "aplikasi-sekolah-terkoreksi_3.html",
+      "outcome": "preserve",
+      "status": "preserved in source",
+      "next_action": "Individual workflow testing not performed unless named in verification."
+    }
+  ],
+  "verification": {
+    "build": "passed",
+    "browser": "student login, temporary password change, desktop dashboard, calendar, schedule, mobile navigation, teacher login/classes, admin login/users passed",
+    "remaining": "All other original prototype workflows retained in source, not individually exercised. No production accounts, cloud persistence or real AI requested."
+  }
+}
